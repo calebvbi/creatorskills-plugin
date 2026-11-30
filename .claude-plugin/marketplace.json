@@ -1,0 +1,16 @@
+{
+  "name": "creatorskills",
+  "description": "CreatorSkills workflows for content creators",
+  "owner": {
+    "name": "CreatorSkills",
+    "email": "support@creatorskills.co",
+    "url": "https://creatorskills.co"
+  },
+  "plugins": [
+    {
+      "name": "creatorskills",
+      "source": "./",
+      "description": "Six guided workflows that take content creators from a rough brief to finished work: video scripts, repurposed posts, writing in your voice, sponsor pitches, analytics readouts and podcast packages."
+    }
+  ]
+}

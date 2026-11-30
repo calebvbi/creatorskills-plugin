@@ -1,0 +1,24 @@
+{
+  "name": "creatorskills",
+  "version": "1.0.0",
+  "description": "Six guided workflows that take content creators from a rough brief to finished work: video scripts, repurposed posts, writing in your voice, sponsor pitches, analytics readouts and podcast packages.",
+  "author": {
+    "name": "CreatorSkills",
+    "email": "support@creatorskills.co",
+    "url": "https://creatorskills.co"
+  },
+  "homepage": "https://creatorskills.co",
+  "repository": "https://github.com/calebvbi/creatorskills-plugin",
+  "license": "MIT",
+  "keywords": [
+    "content-creators",
+    "youtube",
+    "repurposing",
+    "voice",
+    "sponsorship",
+    "analytics",
+    "podcast"
+  ],
+  "displayName": "CreatorSkills",
+  "logo": "assets/logo.png"
+}
