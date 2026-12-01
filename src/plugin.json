@@ -1,0 +1,25 @@
+{
+  "name": "creatorskills",
+  "version": "1.0.0",
+  "description": "Five guided workflows that take content creators from a rough brief to finished work: repurposed posts, writing in your voice, sponsor pitches, analytics readouts and podcast packages.",
+  "author": { "name": "CreatorSkills", "email": "support@creatorskills.co", "url": "https://creatorskills.co" },
+  "homepage": "https://creatorskills.co",
+  "repository": "https://github.com/calebvbi/creatorskills-plugin",
+  "license": "MIT",
+  "keywords": ["content-creators", "youtube", "repurposing", "voice", "sponsorship", "analytics", "podcast"],
+  "listing": {
+    "displayName": "CreatorSkills",
+    "shortDescription": "Finished work for creators",
+    "longDescription": "Guided workflows for people who make videos, podcasts, newsletters and posts. Bring a rough idea, a transcript, some numbers or an offer. Each workflow asks only what it needs, confirms direction when it matters, and hands back finished pieces you can use: channel-native posts, a draft in your own voice with a reusable voice guide, a rate card and pitch, a checked analytics readout with tests to run, or a publish-ready podcast package. Facts come from you. Gaps are marked rather than invented.",
+    "developerName": "CreatorSkills",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "starterPrompts": [
+      "Turn this transcript into posts for each of my channels: ",
+      "Reply to this sponsor offer and protect my rights: "
+    ],
+    "privacyUrl": "https://github.com/calebvbi/creatorskills-plugin/blob/main/PRIVACY.md",
+    "termsUrl": "https://github.com/calebvbi/creatorskills-plugin/blob/main/TERMS.md",
+    "supportUrl": "https://creatorskills.co/docs"
+  }
+}
