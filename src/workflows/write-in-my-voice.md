@@ -1,6 +1,6 @@
 ---
 name: write-in-my-voice
-description: Build a reusable voice guide from a creator's own writing or speech, then write or edit a draft so it sounds like them. Use when someone wants copy in their voice, says a draft sounds like AI, or wants a brand voice or style guide.
+description: "Build a reusable voice guide from a creator's own writing or speech, then write or edit a draft so it sounds like them. Use when someone wants copy in their voice, says a draft sounds like AI, or wants a brand voice or style guide."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: land-a-sponsor
-description: Turn a creator's real audience numbers and a target brand into a rate card, a personalized pitch email with follow-up, and a one-page proposal, or answer an inbound offer. Use for sponsorship pitches, brand deals, rates, media kits and negotiation replies.
+description: "Turn a creator's real audience numbers and a target brand into a rate card, a personalized pitch email with follow-up, and a one-page proposal, or answer an inbound offer. Use for sponsorship pitches, brand deals, rates, media kits and negotiation replies."
 license: MIT
 ---
 

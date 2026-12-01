@@ -1,6 +1,6 @@
 ---
 name: package-podcast-episode
-description: Turn a podcast transcript or recording notes into everything needed to publish: title options, show notes, chapters, clip picks with captions, and guest emails. Use when someone has an episode, interview or transcript to publish or promote.
+description: "Turn a podcast transcript or recording notes into everything needed to publish: title options, show notes, chapters, clip picks with captions, and guest emails. Use when someone has an episode, interview or transcript to publish or promote."
 license: MIT
 ---
 

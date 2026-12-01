@@ -1,6 +1,6 @@
 ---
 name: read-my-analytics
-description: Turn a creator's analytics export or pasted numbers into checked findings, what the data cannot show, and the next three tests with a pass line. Use when someone shares YouTube, TikTok, Instagram, newsletter, podcast or store numbers and asks what is working or what to do next.
+description: "Turn a creator's analytics export or pasted numbers into checked findings, what the data cannot show, and the next three tests with a pass line. Use when someone shares YouTube, TikTok, Instagram, newsletter, podcast or store numbers and asks what is working or what to do next."
 license: MIT
 ---
 

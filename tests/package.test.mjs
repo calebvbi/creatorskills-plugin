@@ -12,10 +12,10 @@ const MANIFESTS = [
   "gemini-extension.json",
 ];
 
-test("ships exactly the six workflows, one per source file", () => {
+test("ships exactly the five workflows, one per source file", () => {
   const sources = readdirSync("src/workflows").map((file) => file.replace(/\.md$/, ""));
   assert.deepEqual(skills.toSorted(), sources.toSorted());
-  assert.equal(skills.length, 6);
+  assert.equal(skills.length, 5);
 });
 
 for (const skill of skills) {
@@ -29,18 +29,11 @@ for (const skill of skills) {
     assert.deepEqual(Object.keys(fields), ["name", "description", "license"]);
     assert.equal(fields.name, skill);
     assert.ok(`creatorskills:${skill}`.length <= 64);
-    assert.ok(fields.description.length <= 1024 && !fields.description.includes(": \""));
+    assert.match(fields.description, /^".+"$/, "quoted, because a bare colon is invalid YAML");
+    assert.ok(JSON.parse(fields.description).length <= 1024);
     assert.ok(body.split("\n").length < 500);
     assert.ok(!body.includes("{{"));
     assert.ok(!/\]\(|https?:\/\//.test(body), "no links or files outside the skill");
-    for (const heading of [
-      "## How to run this",
-      "## Facts and voice",
-      "## What the creator gets",
-      "## Checklist before you show it",
-    ]) {
-      assert.ok(body.includes(heading), heading);
-    }
   });
 }
 

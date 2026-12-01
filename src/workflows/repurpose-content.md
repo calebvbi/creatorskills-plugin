@@ -1,6 +1,6 @@
 ---
 name: repurpose-content
-description: Turn one video, podcast, article or transcript into finished, channel-native posts: a short-form video script, LinkedIn post, X thread and newsletter section, each with a different angle and traceable to the source. Use when someone wants to repurpose, atomize, clip or cross-post existing content.
+description: "Turn one video, podcast, article or transcript into finished, channel-native posts: a short-form video script, LinkedIn post, X thread and newsletter section, each with a different angle and traceable to the source. Use when someone wants to repurpose, atomize, clip or cross-post existing content."
 license: MIT
 ---
 

@@ -1,12 +1,11 @@
 # CreatorSkills
 
-Six guided workflows for people who make videos, podcasts, newsletters and posts. Bring a rough idea, a transcript, some numbers or an offer, and get back finished pieces you can use.
+Five guided workflows for people who make videos, podcasts, newsletters and posts. Bring a rough idea, a transcript, some numbers or an offer, and get back finished pieces you can use.
 
 Each workflow asks only for what it needs, confirms direction when the choice matters, writes everything in full, checks its own work, and marks gaps instead of inventing facts.
 
 | Say something like | You get |
 | --- | --- |
-| "Script a six minute video from this idea" | Full spoken script, three title and thumbnail pairs, shot list |
 | "Turn this transcript into posts" | Short video script, LinkedIn post, X thread, newsletter section, source map |
 | "Write this in my voice" | The draft, plus a one-page voice guide you can reuse anywhere |
 | "Pitch this brand" or "Reply to this offer" | Rate card with the arithmetic, pitch and follow-up, proposal or counter-offer |
